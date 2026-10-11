@@ -224,7 +224,7 @@
             <h4>Crear una cita recurrente</h4>
             <ol>
                 <li>Al crear una nueva cita, marque la casilla <strong>Repetir</strong>.</li>
-                <li>En la lista desplegable situada junto a la casilla <strong>Repetir</strong>, elija la frecuencia: <strong>Cada semana</strong>, <strong>Cada 2 semanas</strong>, <strong>Cada 3 semanas</strong> o <strong>Cada mes</strong>.</li>
+                <li>En la lista desplegable situada junto a la casilla <strong>Repetir</strong>, elija la frecuencia: <strong>Cada semana</strong>, <strong>Cada 2 semanas</strong>, <strong>Cada 3 semanas</strong> o <strong>Cada 4 semanas</strong>.</li>
                 <li>En el campo <strong>veces</strong>, indique cuántas sesiones se crearán (de 1 a 52).</li>
                 <li>Pulse el botón <strong>Guardar</strong>. Las citas se crean automáticamente con la frecuencia indicada.</li>
                 <li>La última sesión de la serie se muestra en el calendario en <strong>color morado</strong> y en la esquina inferior derecha de su recuadro aparece una <strong>bandera de fin (🏁)</strong>; así ve de un vistazo dónde termina la serie. En la vista mensual no aparece la bandera: el recuadro con el número de sesiones de ese día se muestra en morado.</li>
@@ -355,8 +355,8 @@
                 <li>Vaya a la pantalla <strong>Presupuesto</strong>. De forma predeterminada se abre la pestaña <strong>Ingresos</strong>.</li>
                 <li>Todas sus sesiones se listan con la fecha, el nombre del consultante, los honorarios y el estado de cobro.</li>
                 <li>Con el filtro de fecha de la parte superior puede filtrar por un mes o un año concretos.</li>
-                <li>Con el filtro de consultante puede ver los pagos de un consultante determinado.</li>
-                <li>Debajo de la tabla se muestra el resumen con los ingresos totales y los importes cobrados y sin cobrar.</li>
+                <li>Con el filtro de consultante puede ver los pagos de un consultante determinado. Las tarjetas <strong>Total pendiente</strong>, <strong>Vencido</strong> y <strong>No vencido</strong> de la parte superior también se calculan según el consultante seleccionado. El filtro de fecha no afecta a estas tarjetas; siempre abarcan todo el período.</li>
+                <li>La fila <strong>Totales del filtro</strong>, debajo de la tabla (<strong>Total</strong> en el teléfono), muestra el total de honorarios brutos, honorarios netos y descuento (importe y porcentaje) de las sesiones que coinciden con el filtro. En el teléfono solo se ven los honorarios netos.</li>
             </ol>
 
             <h4>Enviar un mensaje de recordatorio de pago</h4>
@@ -544,7 +544,7 @@
 
             <h4>Definir la contraseña de sincronización</h4>
             <ol>
-                <li>La pantalla que aparece tras conectar su cuenta de Google depende de si esa cuenta ya tiene datos sincronizados: en <strong>su primer dispositivo</strong> aparece la pantalla para definir la contraseña; en <strong>el segundo y los siguientes</strong> aparecen el campo "Su contraseña actual..." y el botón <strong>Conectar</strong>. En el segundo dispositivo, escriba la misma contraseña que en el otro dispositivo y pulse <strong>Conectar</strong>; si no la recuerda, responda a su pregunta de seguridad mediante el enlace <strong>Olvidé mi contraseña</strong>.</li>
+                <li>La pantalla que aparece tras conectar su cuenta de Google depende de si esa cuenta ya tiene datos sincronizados: en <strong>su primer dispositivo</strong> aparece la pantalla para definir la contraseña; en <strong>el segundo y los siguientes</strong> aparecen el campo "Su contraseña actual..." y el botón <strong>Conectar</strong>. En el segundo dispositivo, escriba la misma contraseña que en el otro dispositivo y pulse <strong>Conectar</strong>; si no la recuerda, responda a su pregunta de seguridad mediante el enlace <strong>Olvidé mi contraseña</strong>. Revise la sugerencia del campo <strong>Nombre de este dispositivo</strong> en la parte superior de la pantalla; con ese nombre aparecerá en la lista de sus otros dispositivos.</li>
                 <li>Escriba su contraseña de sincronización y repítala en el campo inferior. No hay una longitud obligatoria, pero como todos sus datos se cifran con esta contraseña, le recomendamos elegir una difícil de adivinar, de al menos 8 caracteres.</li>
                 <li>Más abajo, complete la sección <strong>Pregunta de recuperación de contraseña</strong>: una pregunta de seguridad, su respuesta y la repetición de la respuesta. Estos campos son obligatorios: si los deja vacíos, la sincronización no se inicia. Después pulse el botón <strong>Iniciar sincronización</strong>; la primera sincronización comienza automáticamente.</li>
                 <li><strong>Importante:</strong> no olvide esta contraseña. Todos sus datos se cifran con ella. Si la pierde, no será posible acceder a los datos.</li>
@@ -570,8 +570,11 @@
             <h4>Ver los dispositivos conectados</h4>
             <ol>
                 <li>En <strong>Configuración > Sincronización</strong> se muestra la lista <strong>Dispositivos conectados</strong>.</li>
-                <li>De cada dispositivo se muestran el nombre (p. ej., iPhone, iPad, el modelo de Android o el nombre del equipo), el icono de tipo y la última conexión.</li>
+                <li>De cada dispositivo se muestran el nombre que se le dio al configurar la sincronización, el icono de tipo y la hora de su última conexión.</li>
                 <li>Su dispositivo actual se distingue con una etiqueta.</li>
+                <li>Puede cambiar el nombre de este dispositivo con <strong>Cambiar el nombre de este dispositivo</strong>, debajo de la lista; sus otros dispositivos mostrarán el nuevo nombre después de su próxima sincronización.</li>
+                <li>Puede quitar un dispositivo que ya no usa con <strong>Quitar de la lista</strong>, junto a él. Esto no corta el acceso de ese dispositivo: si vuelve a sincronizarse, aparecerá de nuevo en la lista.</li>
+                <li>Si ve un dispositivo que no reconoce, cambie la contraseña de su cuenta de Google y su contraseña de sincronización. Para una solución definitiva, quite el acceso de PsyAgenda en la configuración de seguridad de su cuenta de Google y luego vuelva a conectar sus propios dispositivos.</li>
             </ol>
 
             <h4>Desactivar la sincronización</h4>

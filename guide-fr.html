@@ -224,7 +224,7 @@
             <h4>Créer un rendez-vous récurrent</h4>
             <ol>
                 <li>Lors de la création d'un nouveau rendez-vous, cochez la case <strong>Répéter</strong>.</li>
-                <li>Dans la liste déroulante à côté de <strong>Répéter</strong>, choisissez l'intervalle : <strong>Chaque semaine</strong>, <strong>Toutes les 2 semaines</strong>, <strong>Toutes les 3 semaines</strong> ou <strong>Chaque mois</strong>.</li>
+                <li>Dans la liste déroulante à côté de <strong>Répéter</strong>, choisissez l'intervalle : <strong>Chaque semaine</strong>, <strong>Toutes les 2 semaines</strong>, <strong>Toutes les 3 semaines</strong> ou <strong>Toutes les 4 semaines</strong>.</li>
                 <li>Dans le champ <strong>fois</strong>, saisissez le nombre de séances à créer (de 1 à 52).</li>
                 <li>Sélectionnez <strong>Enregistrer</strong>. Les rendez-vous sont créés automatiquement à la fréquence indiquée.</li>
                 <li>La dernière séance de la série apparaît en <strong>violet</strong> dans le calendrier et un <strong>drapeau d'arrivée (🏁)</strong> s'affiche en bas à droite de sa case ; vous voyez ainsi d'un coup d'œil où se termine la série. En vue mensuelle, le drapeau n'apparaît pas ; c'est l'encadré du nombre de séances de ce jour qui devient violet.</li>
@@ -355,8 +355,8 @@
                 <li>Allez à l'écran <strong>Budget</strong>. L'onglet <strong>Revenus</strong> s'ouvre par défaut.</li>
                 <li>Toutes vos séances sont listées avec la date, le nom du client, les honoraires et le statut d'encaissement.</li>
                 <li>Utilisez le filtre de date en haut pour filtrer par mois ou par année.</li>
-                <li>Utilisez le filtre client pour voir les paiements d'un client donné.</li>
-                <li>Sous le tableau s'affichent le total des revenus et le résumé des montants encaissés/non encaissés.</li>
+                <li>Utilisez le filtre client pour voir les paiements d'un client donné. Les cartes <strong>Total en attente</strong>, <strong>En retard</strong> et <strong>Pas encore dû</strong> en haut sont elles aussi calculées pour le client sélectionné. Le filtre de date n'agit pas sur ces cartes ; elles couvrent toujours toute la période.</li>
+                <li>La ligne <strong>Totaux du filtre</strong> sous le tableau (<strong>Total</strong> sur téléphone) affiche le total des honoraires bruts, des honoraires nets et de la remise (montant et taux) des séances qui correspondent au filtre. Sur téléphone, seuls les honoraires nets s'affichent.</li>
             </ol>
 
             <h4>Envoyer un message de rappel de paiement</h4>
@@ -544,7 +544,7 @@
 
             <h4>Définir le mot de passe de synchronisation</h4>
             <ol>
-                <li>L'écran qui s'ouvre après la connexion de votre compte Google dépend de la présence ou non de données déjà synchronisées dans ce compte : sur <strong>votre premier appareil</strong>, l'écran de définition du mot de passe ; sur <strong>votre deuxième appareil et les suivants</strong>, le champ "Votre mot de passe existant..." et le bouton <strong>Se connecter</strong>. Sur le deuxième appareil, saisissez le même mot de passe que sur l'autre appareil et sélectionnez <strong>Se connecter</strong> ; si vous ne vous souvenez pas du mot de passe, répondez à votre question de sécurité via le lien <strong>Mot de passe oublié</strong>.</li>
+                <li>L'écran qui s'ouvre après la connexion de votre compte Google dépend de la présence ou non de données déjà synchronisées dans ce compte : sur <strong>votre premier appareil</strong>, l'écran de définition du mot de passe ; sur <strong>votre deuxième appareil et les suivants</strong>, le champ "Votre mot de passe existant..." et le bouton <strong>Se connecter</strong>. Sur le deuxième appareil, saisissez le même mot de passe que sur l'autre appareil et sélectionnez <strong>Se connecter</strong> ; si vous ne vous souvenez pas du mot de passe, répondez à votre question de sécurité via le lien <strong>Mot de passe oublié</strong>. Vérifiez la suggestion dans le champ <strong>Nom de cet appareil</strong> en haut de l'écran ; cet appareil apparaîtra sous ce nom dans la liste de vos autres appareils.</li>
                 <li>Saisissez votre mot de passe de synchronisation, puis répétez-le dans le champ ci-dessous. Il n'y a pas de longueur obligatoire, mais comme toutes vos données sont chiffrées avec ce mot de passe, nous vous recommandons un mot de passe d'au moins 8 caractères, difficile à deviner.</li>
                 <li>Remplissez, plus bas, la section <strong>Question de récupération du mot de passe</strong> : une question de sécurité, sa réponse et la confirmation de celle-ci. Ces champs sont obligatoires — si vous les laissez vides, la synchronisation ne démarre pas. Sélectionnez ensuite <strong>Démarrer la synchronisation</strong> ; la première synchronisation se lance automatiquement.</li>
                 <li><strong>Important :</strong> n'oubliez pas ce mot de passe. Toutes vos données sont chiffrées avec celui-ci. Si vous le perdez, vos données deviennent inaccessibles.</li>
@@ -570,8 +570,11 @@
             <h4>Consulter les appareils connectés</h4>
             <ol>
                 <li>Dans <strong>Paramètres > Synchronisation</strong>, la liste <strong>Appareils connectés</strong> s'affiche.</li>
-                <li>Pour chaque appareil, le nom (par ex. iPhone, iPad, nom du modèle Android ou nom de l'ordinateur), une icône indiquant son type et l'heure de dernière connexion sont affichés.</li>
+                <li>Pour chaque appareil, le nom donné lors de la configuration de la synchronisation, une icône indiquant son type et l'heure de dernière connexion sont affichés.</li>
                 <li>Votre appareil actuel est signalé par une étiquette.</li>
+                <li>Vous pouvez changer le nom de cet appareil avec <strong>Renommer cet appareil</strong> sous la liste ; vos autres appareils affichent le nouveau nom après leur prochaine synchronisation.</li>
+                <li>Vous pouvez retirer un appareil que vous n'utilisez plus avec <strong>Retirer de la liste</strong>, à côté de celui-ci. Cela ne coupe pas son accès : s'il se synchronise à nouveau, il réapparaît dans la liste.</li>
+                <li>Si vous voyez un appareil que vous ne reconnaissez pas, changez le mot de passe de votre compte Google et votre mot de passe de synchronisation. Pour une solution sûre, retirez l'accès de PsyAgenda dans les paramètres de sécurité de votre compte Google, puis reconnectez vos propres appareils.</li>
             </ol>
 
             <h4>Désactiver la synchronisation</h4>

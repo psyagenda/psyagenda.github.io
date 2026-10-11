@@ -225,7 +225,7 @@
             <h4>Creating Recurring Appointments</h4>
             <ol>
                 <li>When creating a new appointment, check the <strong>Repeat</strong> checkbox.</li>
-                <li>Select the repeat interval from the dropdown next to the <strong>Repeat</strong> checkbox: <strong>Every Week</strong>, <strong>Every 2 Weeks</strong>, <strong>Every 3 Weeks</strong>, or <strong>Every Month</strong>.</li>
+                <li>Select the repeat interval from the dropdown next to the <strong>Repeat</strong> checkbox: <strong>Every Week</strong>, <strong>Every 2 Weeks</strong>, <strong>Every 3 Weeks</strong>, or <strong>Every 4 Weeks</strong>.</li>
                 <li>Enter the number of sessions in the <strong>Times</strong> box (1-52).</li>
                 <li>Select <strong>Save</strong>. Appointments are automatically created at the specified frequency.</li>
                 <li>The last session in the series appears in <strong>purple</strong> on the calendar, with a <strong>finish flag (🏁)</strong> in the bottom-right corner of its box, so you can see where the series ends at a glance. The flag does not appear in the monthly view; there the day's session-count box turns purple instead.</li>
@@ -356,8 +356,8 @@
                 <li>Go to the <strong>Budget</strong> screen. The <strong>Income</strong> tab opens by default.</li>
                 <li>All your sessions are listed with date, client name, fee, and collection status.</li>
                 <li>Use the date filter at the top to filter by a specific month or year.</li>
-                <li>Use the client filter to view payments for a specific client.</li>
-                <li>At the bottom of the table, total income and collected/uncollected summaries are displayed.</li>
+                <li>Use the client filter to view payments for a specific client. The <strong>Pending Total</strong>, <strong>Overdue</strong>, and <strong>Not Due</strong> cards at the top also follow the selected client. The date filter does not affect these cards; they always cover all time.</li>
+                <li>The <strong>Filter Totals</strong> row at the bottom of the table (<strong>Total</strong> on phones) shows the total gross fee, net fee, and discount (amount and rate) of the sessions that match the filter. On phones, only the net fee is shown.</li>
             </ol>
 
             <h4>Sending a Payment Reminder Message</h4>
@@ -545,7 +545,7 @@
 
             <h4>Setting a Sync Password</h4>
             <ol>
-                <li>After you connect your Google account, the screen that opens depends on whether this account already has synced data: on <strong>your first device</strong> the password setup screen appears, while on <strong>your second and later devices</strong> the "Your existing password..." field and the <strong>Connect</strong> button appear. On the second device, enter the same password you set on the other device and select <strong>Connect</strong>; if you do not remember it, select the <strong>Forgot password</strong> link and answer your security question.</li>
+                <li>After you connect your Google account, the screen that opens depends on whether this account already has synced data: on <strong>your first device</strong> the password setup screen appears, while on <strong>your second and later devices</strong> the "Your existing password..." field and the <strong>Connect</strong> button appear. On the second device, enter the same password you set on the other device and select <strong>Connect</strong>; if you do not remember it, select the <strong>Forgot password</strong> link and answer your security question. Check the suggestion in the <strong>This Device's Name</strong> field at the top of the screen; your other devices list this device under that name.</li>
                 <li>Enter your sync password and type the same password again in the field below. There is no length requirement, but since all your data is encrypted with it, we recommend a hard-to-guess password of at least 8 characters.</li>
                 <li>Fill in the <strong>Password Recovery Question</strong> section below: a security question, its answer, and the answer confirmation. These fields are required — if you leave them empty, synchronization will not start. Then select the <strong>Start Synchronization</strong> button; the initial sync starts automatically.</li>
                 <li><strong>Important:</strong> Do not forget this password. All your data is encrypted with it. If you lose the password, your data cannot be accessed.</li>
@@ -571,8 +571,11 @@
             <h4>Viewing Connected Devices</h4>
             <ol>
                 <li>In <strong>Settings > Sync</strong>, the <strong>Connected Devices</strong> list is displayed.</li>
-                <li>Each device shows its name (e.g., iPhone, iPad, Android model name, or computer name), a type icon, and its last seen time.</li>
+                <li>Each device shows the name it was given when sync was set up, a type icon, and its last seen time.</li>
                 <li>Your current device is marked with a badge.</li>
+                <li>You can change this device's name with <strong>Rename this device</strong> below the list; your other devices show the new name after their next sync.</li>
+                <li>You can remove a device you no longer use with <strong>Remove from List</strong> next to it. This does not cut off that device's access: if it syncs again, it reappears in the list.</li>
+                <li>If you see a device you don't recognize, change your Google account password and your sync password. For a definitive fix, remove PsyAgenda's access in your Google account's security settings, then reconnect your own devices.</li>
             </ol>
 
             <h4>Turning Off Sync</h4>

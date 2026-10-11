@@ -224,7 +224,7 @@
             <h4>Criar um agendamento recorrente</h4>
             <ol>
                 <li>Ao criar um novo agendamento, marque a caixa <strong>Repetir</strong>.</li>
-                <li>Na lista suspensa ao lado da caixa <strong>Repetir</strong>, escolha o intervalo de repetição: <strong>Toda semana</strong>, <strong>A cada 2 semanas</strong>, <strong>A cada 3 semanas</strong> ou <strong>Todo mês</strong>.</li>
+                <li>Na lista suspensa ao lado da caixa <strong>Repetir</strong>, escolha o intervalo de repetição: <strong>Toda semana</strong>, <strong>A cada 2 semanas</strong>, <strong>A cada 3 semanas</strong> ou <strong>A cada 4 semanas</strong>.</li>
                 <li>No campo <strong>vezes</strong>, informe quantas sessões serão criadas (de 1 a 52).</li>
                 <li>Selecione o botão <strong>Salvar</strong>. Os agendamentos são criados automaticamente na frequência indicada.</li>
                 <li>A última sessão da série aparece no calendário em <strong>roxo</strong> e, no canto inferior direito do quadro, surge uma <strong>bandeira de chegada (🏁)</strong>; assim você vê num relance onde a série termina. Na visão mensal a bandeira não aparece: o quadro com o número de sessões daquele dia fica roxo.</li>
@@ -355,8 +355,8 @@
                 <li>Vá para a tela <strong>Orçamento</strong>. Por padrão abre-se a aba <strong>Receitas</strong>.</li>
                 <li>Todas as suas sessões são listadas com data, nome do cliente, honorários e situação de recebimento.</li>
                 <li>Com o filtro de data na parte superior, você pode filtrar por um mês ou um ano específico.</li>
-                <li>Com o filtro de cliente, você pode ver os pagamentos de um cliente específico.</li>
-                <li>Abaixo da tabela são exibidos a receita total e o resumo dos valores recebidos e não recebidos.</li>
+                <li>Com o filtro de cliente, você pode ver os pagamentos de um cliente específico. Os cartões <strong>Total em aberto</strong>, <strong>Vencido</strong> e <strong>A vencer</strong> na parte superior também são calculados para o cliente selecionado. O filtro de data não afeta esses cartões; eles sempre abrangem todo o período.</li>
+                <li>A linha <strong>Totais do filtro</strong>, abaixo da tabela (<strong>Total</strong> no celular), mostra o total dos honorários brutos, dos honorários líquidos e do desconto (valor e percentual) das sessões que correspondem ao filtro. No celular, aparecem apenas os honorários líquidos.</li>
             </ol>
 
             <h4>Enviar uma mensagem de lembrete de pagamento</h4>
@@ -544,7 +544,7 @@
 
             <h4>Definir a senha de sincronização</h4>
             <ol>
-                <li>A tela que aparece depois de conectar sua conta do Google depende de essa conta já ter ou não dados sincronizados: no <strong>seu primeiro dispositivo</strong> aparece a tela para definir a senha; no <strong>segundo dispositivo e nos seguintes</strong> aparecem o campo "Sua senha atual..." e o botão <strong>Conectar</strong>. No segundo dispositivo, digite a mesma senha do outro dispositivo e selecione <strong>Conectar</strong>; se não lembrar a senha, responda à sua pergunta de segurança pelo link <strong>Esqueci minha senha</strong>.</li>
+                <li>A tela que aparece depois de conectar sua conta do Google depende de essa conta já ter ou não dados sincronizados: no <strong>seu primeiro dispositivo</strong> aparece a tela para definir a senha; no <strong>segundo dispositivo e nos seguintes</strong> aparecem o campo "Sua senha atual..." e o botão <strong>Conectar</strong>. No segundo dispositivo, digite a mesma senha do outro dispositivo e selecione <strong>Conectar</strong>; se não lembrar a senha, responda à sua pergunta de segurança pelo link <strong>Esqueci minha senha</strong>. Confira a sugestão no campo <strong>Nome deste dispositivo</strong> no topo da tela; é com esse nome que ele aparece na lista dos seus outros dispositivos.</li>
                 <li>Digite sua senha de sincronização e repita a mesma senha no campo abaixo. Não há exigência de tamanho, mas, como todos os seus dados são criptografados com ela, recomendamos escolher uma senha difícil de adivinhar, com pelo menos 8 caracteres.</li>
                 <li>Mais abaixo, preencha a seção <strong>Pergunta de recuperação de senha</strong>: uma pergunta de segurança, a resposta e a repetição da resposta. Esses campos são obrigatórios — se você os deixar vazios, a sincronização não começa. Em seguida, selecione o botão <strong>Iniciar sincronização</strong>; a primeira sincronização começa automaticamente.</li>
                 <li><strong>Importante:</strong> não esqueça esta senha. Todos os seus dados são criptografados com ela. Se você perder a senha, não será possível acessar os dados.</li>
@@ -570,8 +570,11 @@
             <h4>Ver os dispositivos conectados</h4>
             <ol>
                 <li>Em <strong>Configurações > Sincronização</strong> é exibida a lista <strong>Dispositivos conectados</strong>.</li>
-                <li>De cada dispositivo são exibidos o nome (por ex. iPhone, iPad, o nome do modelo Android ou o nome do computador), o ícone do tipo e o horário do último acesso.</li>
+                <li>De cada dispositivo são exibidos o nome dado ao configurar a sincronização, o ícone do tipo e o horário do último acesso.</li>
                 <li>O dispositivo que você está usando é marcado com uma etiqueta.</li>
+                <li>Você pode mudar o nome deste dispositivo em <strong>Renomear este dispositivo</strong>, abaixo da lista; seus outros dispositivos mostram o novo nome depois da próxima sincronização deles.</li>
+                <li>Você pode remover um dispositivo que não usa mais em <strong>Remover da lista</strong>, ao lado dele. Isso não corta o acesso dele: se ele sincronizar de novo, volta a aparecer na lista.</li>
+                <li>Se você vir um dispositivo que não reconhece, altere a senha da sua conta do Google e a sua senha de sincronização. Para uma solução definitiva, remova o acesso do PsyAgenda nas configurações de segurança da sua conta do Google e depois reconecte seus próprios dispositivos.</li>
             </ol>
 
             <h4>Desativar a sincronização</h4>

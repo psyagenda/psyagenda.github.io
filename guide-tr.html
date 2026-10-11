@@ -225,7 +225,7 @@
             <h4>Tekrarlayan Randevu Oluşturma</h4>
             <ol>
                 <li>Yeni randevu oluştururken <strong>Tekrarla</strong> kutusunu işaretleyin.</li>
-                <li><strong>Tekrarla</strong> kutusunun yanındaki açılır listeden tekrar aralığını seçin: <strong>Her Hafta</strong>, <strong>2 Haftada Bir</strong>, <strong>3 Haftada Bir</strong> veya <strong>Ayda Bir</strong>.</li>
+                <li><strong>Tekrarla</strong> kutusunun yanındaki açılır listeden tekrar aralığını seçin: <strong>Her Hafta</strong>, <strong>2 Haftada Bir</strong>, <strong>3 Haftada Bir</strong> veya <strong>4 Haftada Bir</strong>.</li>
                 <li><strong>Tekrar Sayısı</strong> alanına kaç seans oluşturulacağını girin (1-52 arası).</li>
                 <li><strong>Kaydet</strong> butonuna basın. Belirtilen sıklıkta otomatik olarak randevular oluşturulur.</li>
                 <li>Serinin son seansı takvimde <strong>mor renkte</strong> görünür ve kutusunun sağ alt köşesinde bir <strong>bitiş bayrağı (🏁)</strong> belirir; böylece serinin nerede bittiğini takvime bakar bakmaz görürsünüz. Aylık görünümde bayrak çıkmaz, o günün seans sayısı kutusu mor olur.</li>
@@ -356,8 +356,8 @@
                 <li><strong>Bütçe</strong> ekranına gidin. Varsayılan olarak <strong>Gelirler</strong> sekmesi açılır.</li>
                 <li>Tüm seanslarınız tarih, danışan adı, ücret ve tahsil durumu ile listelenir.</li>
                 <li>Üstteki tarih filtresini kullanarak belirli bir ay veya yıla göre filtreleme yapabilirsiniz.</li>
-                <li>Danışan filtresini kullanarak belirli bir danışanın ödemelerini görebilirsiniz.</li>
-                <li>Tablonun altında toplam gelir ve tahsil edilen/edilmeyen özet bilgileri görüntülenir.</li>
+                <li>Danışan filtresini kullanarak belirli bir danışanın ödemelerini görebilirsiniz. Üstteki <strong>Bekleyen Toplam</strong>, <strong>Vadesi Geçen</strong> ve <strong>Vadesi Gelmemiş</strong> kartları da seçtiğiniz danışana göre hesaplanır. Tarih filtresi bu kartları etkilemez; kartlar her zaman tüm zamanları kapsar.</li>
+                <li>Tablonun altındaki <strong>Filtre Toplamları</strong> satırı (telefonda <strong>Toplam</strong>), filtreye uyan seansların toplam brüt ücretini, net ücretini ve indirimini (tutar ve oran) gösterir. Telefonda yalnız net ücret görünür.</li>
             </ol>
 
             <h4>Ödeme Hatırlatma Mesajı Gönderme</h4>
@@ -545,7 +545,7 @@
 
             <h4>Senkronizasyon Şifresi Belirleme</h4>
             <ol>
-                <li>Google hesabınızı bağladıktan sonra açılan ekran, bu hesapta daha önce senkronize veri olup olmamasına göre değişir: <strong>ilk cihazınızda</strong> şifre belirleme ekranı, <strong>ikinci ve sonraki cihazlarınızda</strong> "Mevcut şifreniz..." alanı ve <strong>Bağlan</strong> butonu gelir. İkinci cihazda diğer cihazdaki şifrenin aynısını girip <strong>Bağlan</strong>'a basın; şifreyi hatırlamıyorsanız <strong>Şifremi unuttum</strong> bağlantısıyla güvenlik sorunuzu cevaplayın.</li>
+                <li>Google hesabınızı bağladıktan sonra açılan ekran, bu hesapta daha önce senkronize veri olup olmamasına göre değişir: <strong>ilk cihazınızda</strong> şifre belirleme ekranı, <strong>ikinci ve sonraki cihazlarınızda</strong> "Mevcut şifreniz..." alanı ve <strong>Bağlan</strong> butonu gelir. İkinci cihazda diğer cihazdaki şifrenin aynısını girip <strong>Bağlan</strong>'a basın; şifreyi hatırlamıyorsanız <strong>Şifremi unuttum</strong> bağlantısıyla güvenlik sorunuzu cevaplayın. Ekranın üstündeki <strong>Bu cihazın adı</strong> alanındaki öneriyi kontrol edin; diğer cihazlarınızın listesinde bu adla görünür.</li>
                 <li>Senkronizasyon şifrenizi girin ve alttaki alana aynı şifreyi tekrar yazın. Uzunluk zorunluluğu yoktur, ancak tüm verileriniz bu şifreyle şifrelendiği için tahmin edilmesi zor, en az 8 karakterli bir şifre seçmenizi öneririz.</li>
                 <li>Altta <strong>Şifre Kurtarma Sorusu</strong> bölümünü doldurun: bir güvenlik sorusu, cevabı ve cevabın tekrarı. Bu alanlar zorunludur — boş bırakırsanız senkronizasyon başlamaz. Ardından <strong>Senkronizasyonu Başlat</strong> butonuna basın; ilk senkronizasyon otomatik başlar.</li>
                 <li><strong>Önemli:</strong> Bu şifreyi unutmayın. Tüm verileriniz bu şifre ile şifrelenir. Şifreyi kaybetmeniz durumunda verilere erişilemez.</li>
@@ -571,8 +571,11 @@
             <h4>Bağlı Cihazları Görüntüleme</h4>
             <ol>
                 <li><strong>Ayarlar > Senkronizasyon</strong> bölümünde <strong>Bağlı Cihazlar</strong> listesi görüntülenir.</li>
-                <li>Her cihazın adı (ör. iPhone, iPad, Android model adı veya bilgisayar adı), tür ikonu ve son görülme zamanı gösterilir.</li>
+                <li>Her cihazın, senkronizasyon kurulurken verilen adı, tür ikonu ve son görülme zamanı gösterilir.</li>
                 <li>Mevcut cihazınız bir etiketle işaretlenir.</li>
+                <li>Bu cihazın adını listenin altındaki <strong>Bu cihazın adını değiştir</strong> ile değiştirebilirsiniz; yeni ad diğer cihazlarınızda bir sonraki senkronizasyondan sonra görünür.</li>
+                <li>Artık kullanmadığınız bir cihazı yanındaki <strong>Listeden kaldır</strong> ile listeden silebilirsiniz. Bu, o cihazın erişimini kesmez: cihaz yeniden senkronize olursa listeye geri gelir.</li>
+                <li>Tanımadığınız bir cihaz görürseniz Google hesabınızın şifresini ve senkron şifrenizi değiştirin. Kesin çözüm için Google hesabınızın güvenlik ayarlarında PsyAgenda'nın erişimini kaldırın; ardından kendi cihazlarınızı yeniden bağlayın.</li>
             </ol>
 
             <h4>Senkronizasyonu Kapatma</h4>

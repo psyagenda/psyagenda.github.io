@@ -224,7 +224,7 @@
             <h4>Creare un appuntamento ricorrente</h4>
             <ol>
                 <li>Quando crea un nuovo appuntamento, selezioni la casella <strong>Ripeti</strong>.</li>
-                <li>Dall'elenco a discesa accanto alla casella <strong>Ripeti</strong>, scelga l'intervallo di ripetizione: <strong>Ogni settimana</strong>, <strong>Ogni 2 settimane</strong>, <strong>Ogni 3 settimane</strong> o <strong>Ogni mese</strong>.</li>
+                <li>Dall'elenco a discesa accanto alla casella <strong>Ripeti</strong>, scelga l'intervallo di ripetizione: <strong>Ogni settimana</strong>, <strong>Ogni 2 settimane</strong>, <strong>Ogni 3 settimane</strong> o <strong>Ogni 4 settimane</strong>.</li>
                 <li>Nella casella <strong>volte</strong> indichi quante sedute creare (da 1 a 52).</li>
                 <li>Prema il pulsante <strong>Salva</strong>. Gli appuntamenti vengono creati automaticamente con la frequenza indicata.</li>
                 <li>L'ultima seduta della serie compare nel calendario in <strong>viola</strong> e nell'angolo in basso a destra del suo riquadro appare una <strong>bandiera di fine (🏁)</strong>; così vede a colpo d'occhio dove finisce la serie. Nella vista mensile la bandiera non compare: diventa viola il riquadro con il numero di sedute di quel giorno.</li>
@@ -355,8 +355,8 @@
                 <li>Vada alla schermata <strong>Bilancio</strong>. Per impostazione predefinita si apre la scheda <strong>Entrate</strong>.</li>
                 <li>Tutte le sue sedute sono elencate con data, nome del cliente, onorario e stato dell'incasso.</li>
                 <li>Con il filtro per data in alto può filtrare per un mese o un anno specifico.</li>
-                <li>Con il filtro per cliente può vedere i pagamenti di un determinato cliente.</li>
-                <li>Sotto la tabella sono mostrati il totale delle entrate e il riepilogo degli importi incassati e non incassati.</li>
+                <li>Con il filtro per cliente può vedere i pagamenti di un determinato cliente. Anche i riquadri <strong>Totale da incassare</strong>, <strong>Scaduto</strong> e <strong>Non ancora scaduto</strong> in alto vengono calcolati per il cliente selezionato. Il filtro per data non influisce su questi riquadri; coprono sempre tutto il periodo.</li>
+                <li>La riga <strong>Totali del filtro</strong> sotto la tabella (sul telefono <strong>Totale</strong>) mostra il totale dell'onorario lordo, dell'onorario netto e dello sconto (importo e percentuale) delle sedute che corrispondono al filtro. Sul telefono è visibile solo l'onorario netto.</li>
             </ol>
 
             <h4>Inviare un messaggio di promemoria di pagamento</h4>
@@ -544,7 +544,7 @@
 
             <h4>Definire la password di sincronizzazione</h4>
             <ol>
-                <li>Dopo aver collegato il suo account Google, la schermata che si apre dipende dal fatto che questo account contenga già dati sincronizzati: sul <strong>suo primo dispositivo</strong> compare la schermata per definire la password; sul <strong>secondo dispositivo e sui successivi</strong> compaiono il campo "La sua password attuale..." e il pulsante <strong>Collega</strong>. Sul secondo dispositivo inserisca la stessa password impostata sull'altro dispositivo e prema <strong>Collega</strong>; se non la ricorda, risponda alla sua domanda di sicurezza tramite il link <strong>Password dimenticata</strong>.</li>
+                <li>Dopo aver collegato il suo account Google, la schermata che si apre dipende dal fatto che questo account contenga già dati sincronizzati: sul <strong>suo primo dispositivo</strong> compare la schermata per definire la password; sul <strong>secondo dispositivo e sui successivi</strong> compaiono il campo "La sua password attuale..." e il pulsante <strong>Collega</strong>. Sul secondo dispositivo inserisca la stessa password impostata sull'altro dispositivo e prema <strong>Collega</strong>; se non la ricorda, risponda alla sua domanda di sicurezza tramite il link <strong>Password dimenticata</strong>. Verifichi il suggerimento nel campo <strong>Nome di questo dispositivo</strong> in alto nella schermata; con questo nome il dispositivo comparirà nell'elenco sugli altri suoi dispositivi.</li>
                 <li>Inserisca la sua password di sincronizzazione e la riscriva nel campo sottostante. Non c'è una lunghezza obbligatoria, ma poiché tutti i suoi dati vengono cifrati con questa password, Le consigliamo di sceglierne una difficile da indovinare, di almeno 8 caratteri.</li>
                 <li>Più in basso, compili la sezione <strong>Domanda di recupero della password</strong>: una domanda di sicurezza, la sua risposta e la ripetizione della risposta. Questi campi sono obbligatori — se li lascia vuoti, la sincronizzazione non si avvia. Prema poi il pulsante <strong>Avvia la sincronizzazione</strong>; la prima sincronizzazione parte automaticamente.</li>
                 <li><strong>Importante:</strong> non dimentichi questa password. Tutti i suoi dati vengono cifrati con essa. Se la perde, non sarà possibile accedere ai dati.</li>
@@ -570,8 +570,11 @@
             <h4>Visualizzare i dispositivi collegati</h4>
             <ol>
                 <li>In <strong>Impostazioni > Sincronizzazione</strong> viene mostrato l'elenco <strong>Dispositivi collegati</strong>.</li>
-                <li>Di ogni dispositivo vengono mostrati il nome (per es. iPhone, iPad, il nome del modello Android o il nome del computer), l'icona del tipo e l'ora dell'ultimo collegamento.</li>
+                <li>Per ogni dispositivo vengono mostrati il nome assegnato durante la configurazione della sincronizzazione, l'icona del tipo e l'ora dell'ultimo accesso.</li>
                 <li>Il suo dispositivo attuale è contrassegnato da un'etichetta.</li>
+                <li>Può cambiare il nome di questo dispositivo con <strong>Rinomina questo dispositivo</strong> sotto l'elenco; gli altri suoi dispositivi mostreranno il nuovo nome dopo la loro prossima sincronizzazione.</li>
+                <li>Può rimuovere un dispositivo che non usa più con <strong>Rimuovi dall'elenco</strong> accanto ad esso. Questo non blocca l'accesso di quel dispositivo: se il dispositivo si sincronizza di nuovo, ricompare nell'elenco.</li>
+                <li>Se vede un dispositivo che non riconosce, cambi la password del suo account Google e la password di sincronizzazione. Per una soluzione definitiva, rimuova l'accesso di PsyAgenda nelle impostazioni di sicurezza del suo account Google e poi ricolleghi i suoi dispositivi.</li>
             </ol>
 
             <h4>Disattivare la sincronizzazione</h4>

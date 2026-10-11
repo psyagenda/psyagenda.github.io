@@ -224,7 +224,7 @@
             <h4>Wiederkehrenden Termin anlegen</h4>
             <ol>
                 <li>Aktivieren Sie beim Anlegen eines neuen Termins das Kästchen <strong>Wiederholen</strong>.</li>
-                <li>Wählen Sie in der Auswahlliste neben <strong>Wiederholen</strong> das Intervall: <strong>Jede Woche</strong>, <strong>Alle 2 Wochen</strong>, <strong>Alle 3 Wochen</strong> oder <strong>Jeden Monat</strong>.</li>
+                <li>Wählen Sie in der Auswahlliste neben <strong>Wiederholen</strong> das Intervall: <strong>Jede Woche</strong>, <strong>Alle 2 Wochen</strong>, <strong>Alle 3 Wochen</strong> oder <strong>Alle 4 Wochen</strong>.</li>
                 <li>Geben Sie im Feld <strong>Mal</strong> ein, wie viele Sitzungen angelegt werden sollen (1 bis 52).</li>
                 <li>Wählen Sie <strong>Speichern</strong> aus. Die Termine werden automatisch im gewählten Intervall angelegt.</li>
                 <li>Die letzte Sitzung der Serie wird im Kalender <strong>violett</strong> dargestellt, und rechts unten in ihrem Feld erscheint eine <strong>Zielflagge (🏁)</strong>; so sehen Sie auf einen Blick, wo die Serie endet. In der Monatsansicht gibt es keine Flagge, dort wird das Feld mit der Sitzungsanzahl dieses Tages violett.</li>
@@ -355,8 +355,8 @@
                 <li>Wechseln Sie zur Ansicht <strong>Budget</strong>. Standardmäßig öffnet sich der Reiter <strong>Einnahmen</strong>.</li>
                 <li>Alle Ihre Sitzungen werden mit Datum, Klientenname, Honorar und Zahlungsstatus aufgelistet.</li>
                 <li>Mit dem Datumsfilter oben filtern Sie nach einem bestimmten Monat oder Jahr.</li>
-                <li>Mit dem Klientenfilter sehen Sie die Zahlungen eines bestimmten Klienten.</li>
-                <li>Unter der Tabelle werden die Gesamteinnahmen sowie die Summen für bezahlt/unbezahlt angezeigt.</li>
+                <li>Mit dem Klientenfilter sehen Sie die Zahlungen eines bestimmten Klienten. Auch die Karten <strong>Offen gesamt</strong>, <strong>Überfällig</strong> und <strong>Noch nicht fällig</strong> oben richten sich nach dem gewählten Klienten. Der Datumsfilter wirkt sich nicht auf diese Karten aus; sie umfassen immer den gesamten Zeitraum.</li>
+                <li>Die Zeile <strong>Gefilterte Summen</strong> unter der Tabelle (auf dem Telefon <strong>Summe</strong>) zeigt die Summe der Bruttohonorare, der Nettohonorare und des Rabatts (Betrag und Prozentsatz) der Sitzungen, die dem Filter entsprechen. Auf dem Telefon wird nur das Nettohonorar angezeigt.</li>
             </ol>
 
             <h4>Zahlungserinnerung senden</h4>
@@ -544,7 +544,7 @@
 
             <h4>Synchronisierungspasswort festlegen</h4>
             <ol>
-                <li>Welche Ansicht nach dem Verbinden Ihres Google-Kontos erscheint, hängt davon ab, ob in diesem Konto bereits synchronisierte Daten vorhanden sind: Auf <strong>Ihrem ersten Gerät</strong> erscheint die Ansicht zum Festlegen des Passworts, auf <strong>Ihrem zweiten und jedem weiteren Gerät</strong> das Feld "Ihr bestehendes Passwort..." mit der Schaltfläche <strong>Verbinden</strong>. Geben Sie auf dem zweiten Gerät dasselbe Passwort wie auf dem anderen Gerät ein und wählen Sie <strong>Verbinden</strong> aus; wenn Sie sich nicht an das Passwort erinnern, beantworten Sie über den Link <strong>Passwort vergessen</strong> Ihre Sicherheitsfrage.</li>
+                <li>Welche Ansicht nach dem Verbinden Ihres Google-Kontos erscheint, hängt davon ab, ob in diesem Konto bereits synchronisierte Daten vorhanden sind: Auf <strong>Ihrem ersten Gerät</strong> erscheint die Ansicht zum Festlegen des Passworts, auf <strong>Ihrem zweiten und jedem weiteren Gerät</strong> das Feld "Ihr bestehendes Passwort..." mit der Schaltfläche <strong>Verbinden</strong>. Geben Sie auf dem zweiten Gerät dasselbe Passwort wie auf dem anderen Gerät ein und wählen Sie <strong>Verbinden</strong> aus; wenn Sie sich nicht an das Passwort erinnern, beantworten Sie über den Link <strong>Passwort vergessen</strong> Ihre Sicherheitsfrage. Prüfen Sie den Vorschlag im Feld <strong>Name dieses Geräts</strong> oben auf dem Bildschirm; unter diesem Namen erscheint das Gerät in der Liste Ihrer anderen Geräte.</li>
                 <li>Geben Sie Ihr Synchronisierungspasswort ein und wiederholen Sie es im Feld darunter. Es gibt keine Mindestlänge, aber da alle Ihre Daten mit diesem Passwort verschlüsselt werden, empfehlen wir ein schwer zu erratendes Passwort mit mindestens 8 Zeichen.</li>
                 <li>Füllen Sie unten den Bereich <strong>Frage zur Passwortwiederherstellung</strong> aus: eine Sicherheitsfrage, die Antwort und die Wiederholung der Antwort. Diese Felder sind Pflicht – bleiben sie leer, startet die Synchronisierung nicht. Wählen Sie dann <strong>Synchronisierung starten</strong> aus; die erste Synchronisierung beginnt automatisch.</li>
                 <li><strong>Wichtig:</strong> Vergessen Sie dieses Passwort nicht. Alle Ihre Daten werden damit verschlüsselt. Geht das Passwort verloren, sind die Daten nicht mehr zugänglich.</li>
@@ -570,8 +570,11 @@
             <h4>Verbundene Geräte ansehen</h4>
             <ol>
                 <li>Unter <strong>Einstellungen > Synchronisierung</strong> wird die Liste <strong>Verbundene Geräte</strong> angezeigt.</li>
-                <li>Für jedes Gerät werden Name (z. B. iPhone, iPad, Android-Modellname oder Computername), Typsymbol und Zeitpunkt der letzten Aktivität angezeigt.</li>
+                <li>Für jedes Gerät werden der bei der Einrichtung der Synchronisierung vergebene Name, ein Typsymbol und der Zeitpunkt der letzten Aktivität angezeigt.</li>
                 <li>Ihr aktuelles Gerät ist mit einem Hinweis gekennzeichnet.</li>
+                <li>Den Namen dieses Geräts ändern Sie unter der Liste mit <strong>Dieses Gerät umbenennen</strong>; Ihre anderen Geräte zeigen den neuen Namen nach ihrer nächsten Synchronisierung.</li>
+                <li>Ein Gerät, das Sie nicht mehr verwenden, entfernen Sie mit <strong>Aus der Liste entfernen</strong> daneben. Das sperrt den Zugriff dieses Geräts nicht: Synchronisiert es erneut, erscheint es wieder in der Liste.</li>
+                <li>Wenn Sie ein Gerät sehen, das Sie nicht kennen, ändern Sie das Passwort Ihres Google-Kontos und Ihr Synchronisierungspasswort. Für eine sichere Lösung entfernen Sie in den Sicherheitseinstellungen Ihres Google-Kontos den Zugriff von PsyAgenda und verbinden anschließend Ihre eigenen Geräte neu.</li>
             </ol>
 
             <h4>Synchronisierung beenden</h4>
