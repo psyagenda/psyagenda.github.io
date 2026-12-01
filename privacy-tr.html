@@ -65,7 +65,7 @@
 <main>
     <div class="wrap page-head">
         <h1>Gizlilik Politikası</h1>
-        <p class="subtitle">Son güncelleme: 16 Ağustos 2026 &middot; Sözleşme sürümü: 7</p>
+        <p class="subtitle">Son güncelleme: 1 Aralık 2026 &middot; Sözleşme sürümü: 8</p>
     </div>
     <div class="wrap doc-layout">
         <aside class="toc">
@@ -109,14 +109,14 @@
     <ul>
         <li>Senkronizasyon tamamen isteğe bağlıdır ve varsayılan olarak kapalıdır.</li>
         <li>Etkinleştirildiğinde veriler, cihazdan ayrılmadan önce kullanıcının belirlediği senkronizasyon şifresiyle AES-256-GCM standardında şifrelenir ve yalnızca kullanıcının kendi Google Drive hesabındaki özel uygulama alanına (appDataFolder) yüklenir.</li>
-        <li>Aynı Google hesabı ve aynı senkronizasyon şifresiyle kullanılan diğer cihazlar bu şifreli veriyi indirir ve yalnızca kendi üzerinde çözer; çözülen veriler o cihazın şifreli veritabanına yazılır. Böylece cihazlar arası senkronizasyon, veriler hiçbir aşamada şifresiz dolaşmadan sağlanır.</li>
+        <li>Aynı Google hesabı ve aynı senkronizasyon şifresiyle kullanılan diğer cihazlar bu şifreli veriyi indirir ve yalnızca kendi üzerinde çözer; çözülen veriler o cihazın şifreli veritabanına yazılır. Böylece danışan ve iş verileri cihazlar arasında hiçbir aşamada şifresiz dolaşmaz. Senkronizasyonun işleyişi için yalnızca cihaz adları, platform, son senkronizasyon zamanı ve güvenlik sorusunun metni (cevabı değil) şifrelenmeden kullanıcının kendi Google Drive alanında tutulur; bağlı Google hesabının e-posta adresi yalnızca cihazda saklanır.</li>
         <li>Şifreleme anahtarı hiçbir yere gönderilmez; yalnızca kullanıcının cihazında senkronizasyon şifresinden türetilir. Google dahil hiçbir taraf, geliştirici de dahil, şifrelenmiş verileri çözemez.</li>
     </ul>
 
     <h2>Yapay Zeka Kullanımı ve Veri Paylaşımı</h2>
     <ul>
         <li>AI özellikleri tamamen isteğe bağlıdır. Kullanıcı kendi API anahtarını girer ve hangi verilerin işleneceğine kendisi karar verir.</li>
-        <li>AI kullanıldığında yalnızca ilgili seans notları, test verileri veya görseller Google Gemini API'ye gönderilir.</li>
+        <li>AI kullanıldığında yalnızca işleme konu içerik (ilgili seans notları, danışan özel notları, test verileri veya görseller) ile girilmişse danışanın yaşı ve cinsiyeti Google Gemini API'ye gönderilir; genel değerlendirmede seans ve test tarihleri de gönderilir. Ad, soyad, telefon ve e-posta gönderilmez.</li>
         <li>Danışan kimlik bilgileri (ad-soyad, telefon, e-posta, adres) uygulama tarafından AI servisine gönderilmez; bu kayıt alanları hiçbir analize dahil edilmez. Ancak seans notları, test yanıtları ve danışan kartındaki notlar gibi serbest metin alanları analize olduğu gibi dahil edilir — bu alanlara danışanın kimliğini ifşa edebilecek bilgi girmemek kullanıcının sorumluluğundadır.</li>
         <li>Google'ın veri kullanım politikaları, kullanıcının API planına (ücretsiz/ücretli) göre değişir. Detaylı bilgi uygulama içi API rehberinde mevcuttur.</li>
     </ul>
@@ -135,14 +135,14 @@
         <li><strong>Google Gemini API:</strong> İsteğe bağlı AI analiz (kullanıcının kendi API anahtarı ile).</li>
         <li><strong>Google Drive:</strong> İsteğe bağlı şifreli senkronizasyon (kullanıcının kendi hesabı).</li>
         <li><strong>Google Play / App Store:</strong> Uygulama dağıtımı ve lisans doğrulama.</li>
-        <li><strong>RevenueCat:</strong> Abonelik satın alma akışı, makbuz doğrulaması ve uygulama açılışında abonelik/lisans durumunun doğrulanması için cihaza özel rastgele bir kullanıcı kimliği (App User ID) ve mağaza satın alma makbuzu paylaşılır. Hediye lisanslar da bu kimlik üzerinden tanımlanır. Kişisel veri (isim, e-posta, seans notları, danışana ait mahrem bilgiler) paylaşılmaz.</li>
-        <li>Ayrıca uygulama, internet bağlantısının varlığını saptamak için kullanıcı verisi taşımayan periyodik bir erişilebilirlik denetimi yapar. Bunlar dışında, kullanıcının Hakkında > Destek/Geri Bildirim akışıyla gönüllü olarak başlattığı destek e-postaları haricinde, hiçbir üçüncü taraf servisine veri aktarımı yapılmaz.</li>
+        <li><strong>RevenueCat:</strong> Abonelik satın alma akışı, makbuz doğrulaması ve uygulama açılışında abonelik/lisans durumunun doğrulanması için cihaza özel rastgele bir kullanıcı kimliği (App User ID) ve mağaza satın alma makbuzu paylaşılır. Hediye lisanslar da bu kimlik üzerinden tanımlanır. RevenueCat'in iOS kitaplığı bu isteklerle birlikte cihaz modelini, işletim sistemi sürümünü, dili, mağaza ülkesini ve Apple'ın uygulamaya özel cihaz tanımlayıcısını (IDFV) da iletir; RevenueCat bu kayıtlardan geliştiriciye abonelik istatistikleri çıkarır. Kişisel veri (isim, e-posta, seans notları, danışana ait mahrem bilgiler) paylaşılmaz.</li>
+        <li>Ayrıca uygulama, internet bağlantısının varlığını saptamak için Google'ın bağlantı denetim adresine kullanıcı verisi taşımayan periyodik bir istek gönderir. Bunlar dışında, kullanıcının Hakkında > Destek/Geri Bildirim akışıyla gönüllü olarak başlattığı destek e-postaları haricinde, hiçbir üçüncü taraf servisine veri aktarımı yapılmaz.</li>
     </ul>
 
     <h2>Reklam ve İzleme Yokluğu</h2>
     <ul>
         <li>PsyAgenda hiçbir reklam göstermez. Hiçbir reklam ağı entegrasyonu yoktur.</li>
-        <li>Hiçbir analitik servis (Google Analytics, Firebase Analytics, Mixpanel vb.) içermez; hiçbir kullanım istatistiği toplanmaz.</li>
+        <li>Hiçbir analitik servis (Google Analytics, Firebase Analytics, Mixpanel vb.) içermez; uygulama içi kullanım istatistiği toplanmaz. Abonelik kayıtlarından geliştiriciye yalnızca RevenueCat üzerinden abonelik istatistikleri sunulur.</li>
         <li>Apple App Tracking Transparency (ATT) kapsamında hiçbir izleme yapılmaz; IDFA gibi reklam tanımlayıcıları talep edilmez.</li>
         <li>Hiçbir crash reporting / otomatik hata raporlama servisi kullanılmaz. Teknik hata kayıtları yalnızca kullanıcının elle başlattığı destek e-postalarıyla iletilir.</li>
     </ul>

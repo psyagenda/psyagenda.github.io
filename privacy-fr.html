@@ -64,7 +64,7 @@
 <main>
     <div class="wrap page-head">
         <h1>Politique de confidentialité</h1>
-        <p class="subtitle">Dernière mise à jour : 16 août 2026 (version de l'accord : 7)</p>
+        <p class="subtitle">Dernière mise à jour : 1er décembre 2026 (version de l'accord : 8)</p>
     </div>
     <div class="wrap doc-layout">
         <aside class="toc">
@@ -108,14 +108,14 @@
     <ul>
         <li>La synchronisation est entièrement facultative et désactivée par défaut.</li>
         <li>Lorsqu'elle est activée, les données sont chiffrées, avant de quitter l'appareil, selon le standard AES-256-GCM avec le mot de passe de synchronisation défini par l'utilisateur, et envoyées uniquement vers l'espace privé de l'application (appDataFolder) du compte Google Drive personnel de l'utilisateur.</li>
-        <li>Les autres appareils utilisés avec le même compte Google et le même mot de passe de synchronisation téléchargent ces données chiffrées et ne les déchiffrent que localement ; les données déchiffrées sont écrites dans la base de données chiffrée de l'appareil concerné. La synchronisation entre appareils est ainsi assurée sans que les données circulent en clair à aucun moment.</li>
+        <li>Les autres appareils utilisés avec le même compte Google et le même mot de passe de synchronisation téléchargent ces données chiffrées et ne les déchiffrent que localement ; les données déchiffrées sont écrites dans la base de données chiffrée de l'appareil concerné. Les données des clients et du cabinet ne circulent ainsi jamais en clair entre les appareils. Pour le fonctionnement de la synchronisation, seuls les noms des appareils, la plateforme, l'heure de la dernière synchronisation et le texte de la question de sécurité (pas sa réponse) sont conservés non chiffrés dans l'espace Google Drive de l'utilisateur ; l'adresse e-mail du compte Google connecté n'est stockée que sur l'appareil.</li>
         <li>La clé de chiffrement n'est envoyée nulle part ; elle est dérivée du mot de passe de synchronisation uniquement sur l'appareil de l'utilisateur. Personne, pas même Google ou le développeur, ne peut déchiffrer les données chiffrées.</li>
     </ul>
 
     <h2>Utilisation de l'IA et partage de données</h2>
     <ul>
         <li>Les fonctions d'IA sont entièrement facultatives. L'utilisateur saisit sa propre clé API et décide lui-même des données à traiter.</li>
-        <li>Lorsque l'IA est utilisée, seules les notes de séance, les données de tests ou les images concernées sont envoyées à l'API Google Gemini.</li>
+        <li>Lorsque l'IA est utilisée, seuls le contenu traité (les notes de séance concernées, les notes privées du client, les données de tests ou les images) et, s'ils sont renseignés, l'âge et le sexe du client sont envoyés à l'API Google Gemini ; pour l'évaluation globale, les dates des séances et des tests sont également envoyées. Les noms, numéros de téléphone et adresses e-mail ne sont pas envoyés.</li>
         <li>Les données d'identité des clients (nom et prénom, téléphone, e-mail, adresse) ne sont pas envoyées par l'application au service d'IA ; ces champs ne sont inclus dans aucune analyse. En revanche, les champs de texte libre tels que les notes de séance, les réponses aux tests et les notes de la fiche client sont inclus tels quels dans l'analyse — il incombe à l'utilisateur de ne pas y saisir d'informations susceptibles de révéler l'identité du client.</li>
         <li>Les politiques d'utilisation des données de Google varient selon l'offre API de l'utilisateur (gratuite/payante). Des informations détaillées figurent dans le guide de l'API intégré à l'application.</li>
     </ul>
@@ -134,14 +134,14 @@
         <li><strong>API Google Gemini :</strong> analyse facultative par l'IA (avec la clé API personnelle de l'utilisateur).</li>
         <li><strong>Google Drive :</strong> synchronisation chiffrée facultative (compte personnel de l'utilisateur).</li>
         <li><strong>Google Play / App Store :</strong> distribution de l'application et vérification de la licence.</li>
-        <li><strong>RevenueCat :</strong> un identifiant utilisateur aléatoire propre à l'appareil (App User ID) et le reçu d'achat de la boutique sont partagés pour le processus d'achat d'abonnement, la validation du reçu et la vérification du statut d'abonnement/licence au lancement de l'application. Les licences offertes sont également attribuées via cet identifiant. Aucune donnée personnelle (nom, e-mail, notes de séance, informations confidentielles sur les clients) n'est partagée.</li>
-        <li>L'application effectue également une vérification périodique de la connectivité, sans aucune donnée utilisateur, pour détecter la disponibilité d'une connexion Internet. En dehors de cela, et à l'exception des e-mails d'assistance déclenchés volontairement par l'utilisateur via le parcours À propos > Assistance/Commentaires, aucune donnée n'est transmise à un service tiers.</li>
+        <li><strong>RevenueCat :</strong> un identifiant utilisateur aléatoire propre à l'appareil (App User ID) et le reçu d'achat de la boutique sont partagés pour le processus d'achat d'abonnement, la validation du reçu et la vérification du statut d'abonnement/licence au lancement de l'application. Les licences offertes sont également attribuées via cet identifiant. Avec ces requêtes, la bibliothèque iOS de RevenueCat transmet aussi le modèle de l'appareil, la version du système d'exploitation, la langue, le pays de la boutique et l'identifiant d'appareil propre à l'application fourni par Apple (IDFV) ; à partir de ces données, RevenueCat établit des statistiques d'abonnement pour le développeur. Aucune donnée personnelle (nom, e-mail, notes de séance, informations confidentielles sur les clients) n'est partagée.</li>
+        <li>L'application envoie également, de façon périodique, une requête sans aucune donnée utilisateur à l'adresse de vérification de connectivité de Google pour détecter la disponibilité d'une connexion Internet. En dehors de cela, et à l'exception des e-mails d'assistance déclenchés volontairement par l'utilisateur via le parcours À propos > Assistance/Commentaires, aucune donnée n'est transmise à un service tiers.</li>
     </ul>
 
     <h2>Absence de publicité et de suivi</h2>
     <ul>
         <li>PsyAgenda n'affiche aucune publicité. Aucun réseau publicitaire n'est intégré.</li>
-        <li>Elle ne contient aucun service d'analyse (Google Analytics, Firebase Analytics, Mixpanel, etc.) ; aucune statistique d'utilisation n'est collectée.</li>
+        <li>Elle ne contient aucun service d'analyse (Google Analytics, Firebase Analytics, Mixpanel, etc.) ; aucune statistique d'utilisation n'est collectée dans l'application. Les statistiques d'abonnement ne sont fournies au développeur que par RevenueCat, à partir des données d'abonnement.</li>
         <li>Aucun suivi n'est effectué au sens de l'App Tracking Transparency (ATT) d'Apple ; les identifiants publicitaires tels que l'IDFA ne sont pas demandés.</li>
         <li>Aucun service de signalement de plantage / de rapport d'erreur automatique n'est utilisé. Les enregistrements techniques d'erreur ne sont transmis que par des e-mails d'assistance déclenchés manuellement par l'utilisateur.</li>
     </ul>

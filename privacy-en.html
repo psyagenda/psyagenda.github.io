@@ -65,7 +65,7 @@
 <main>
     <div class="wrap page-head">
         <h1>Privacy Policy</h1>
-        <p class="subtitle">Last updated: August 16, 2026 &middot; Agreement version: 7</p>
+        <p class="subtitle">Last updated: December 1, 2026 &middot; Agreement version: 8</p>
     </div>
     <div class="wrap doc-layout">
         <aside class="toc">
@@ -109,14 +109,14 @@
     <ul>
         <li>Synchronization is entirely optional and disabled by default.</li>
         <li>When enabled, data is encrypted with the user's chosen synchronization password using the AES-256-GCM standard before it leaves the device, and is uploaded only to the private app data folder (appDataFolder) in the user's own Google Drive account.</li>
-        <li>Other devices used with the same Google account and the same synchronization password download this encrypted data and decrypt it only on the device itself; the decrypted data is written into that device's encrypted database. Synchronization between devices therefore happens without the data ever traveling unencrypted.</li>
+        <li>Other devices used with the same Google account and the same synchronization password download this encrypted data and decrypt it only on the device itself; the decrypted data is written into that device's encrypted database. Client and practice data therefore never travel between devices unencrypted. For synchronization to work, only device names, platform, last synchronization time, and the text of the security question (not its answer) are stored unencrypted in the user's own Google Drive area; the email address of the connected Google account is stored only on the device.</li>
         <li>The encryption key is never transmitted anywhere; it is derived solely on the user's device from the synchronization password. No party, including Google and the developer, can decrypt the encrypted data.</li>
     </ul>
 
     <h2>AI Usage and Data Sharing</h2>
     <ul>
         <li>AI features are entirely optional. The user enters their own API key and decides which data is processed.</li>
-        <li>When AI is used, only the relevant session notes, test data, or images are sent to the Google Gemini API.</li>
+        <li>When AI is used, only the content being processed (the relevant session notes, the client's private notes, test data, or images) and, if entered, the client's age and gender are sent to the Google Gemini API; for the general evaluation, session and test dates are also sent. Names, phone numbers, and email addresses are not sent.</li>
         <li>Client identity details (full name, phone, email, address) are not sent to the AI service by the application; those record fields are never included in any analysis. However, free-text fields such as session notes, test responses, and the notes on the client card are included in the analysis as-is — it is the user's responsibility not to enter information into those fields that could reveal the client's identity.</li>
         <li>Google's data usage policies vary depending on the user's API plan (free/paid). Detailed information is available in the in-app API Guide.</li>
     </ul>
@@ -135,14 +135,14 @@
         <li><strong>Google Gemini API:</strong> Optional AI analysis (with the user's own API key).</li>
         <li><strong>Google Drive:</strong> Optional encrypted synchronization (the user's own account).</li>
         <li><strong>Google Play / App Store:</strong> App distribution and license verification.</li>
-        <li><strong>RevenueCat:</strong> A device-specific random user identifier (App User ID) and the store purchase receipt are shared for the subscription purchase flow, receipt validation, and verification of subscription/license status at app launch. Gift licenses are also granted via this identifier. No personal data (name, email, session notes, confidential client information) is shared.</li>
-        <li>The app also performs a periodic reachability check, carrying no user data, to detect whether an internet connection is available. Beyond these, and beyond support emails the user voluntarily initiates via About > Support/Feedback, no data is transferred to any third-party service.</li>
+        <li><strong>RevenueCat:</strong> A device-specific random user identifier (App User ID) and the store purchase receipt are shared for the subscription purchase flow, receipt validation, and verification of subscription/license status at app launch. Gift licenses are also granted via this identifier. With these requests, RevenueCat's iOS library also sends the device model, operating system version, language, store country, and Apple's app-specific device identifier (IDFV); RevenueCat derives subscription statistics for the developer from these records. No personal data (name, email, session notes, confidential client information) is shared.</li>
+        <li>The app also sends a periodic request, carrying no user data, to Google's connectivity check address to detect whether an internet connection is available. Beyond these, and beyond support emails the user voluntarily initiates via About > Support/Feedback, no data is transferred to any third-party service.</li>
     </ul>
 
     <h2>No Advertising or Tracking</h2>
     <ul>
         <li>PsyAgenda displays no advertisements. There is no integration with any ad network.</li>
-        <li>It contains no analytics services (Google Analytics, Firebase Analytics, Mixpanel, etc.); no usage statistics are collected.</li>
+        <li>It contains no analytics services (Google Analytics, Firebase Analytics, Mixpanel, etc.); no in-app usage statistics are collected. Subscription statistics are provided to the developer only through RevenueCat, based on subscription records.</li>
         <li>Under Apple's App Tracking Transparency (ATT), no tracking is performed; advertising identifiers such as IDFA are not requested.</li>
         <li>No crash reporting / automatic error reporting service is used. Technical error records are transmitted only via support emails the user manually initiates.</li>
     </ul>

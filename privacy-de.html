@@ -64,7 +64,7 @@
 <main>
     <div class="wrap page-head">
         <h1>Datenschutzerklärung</h1>
-        <p class="subtitle">Zuletzt aktualisiert: 16. August 2026 (Vertragsversion: 7)</p>
+        <p class="subtitle">Zuletzt aktualisiert: 1. Dezember 2026 (Vertragsversion: 8)</p>
     </div>
     <div class="wrap doc-layout">
         <aside class="toc">
@@ -108,14 +108,14 @@
     <ul>
         <li>Die Synchronisierung ist vollständig optional und standardmäßig deaktiviert.</li>
         <li>Ist sie aktiviert, werden die Daten, bevor sie das Gerät verlassen, mit dem vom Nutzer festgelegten Synchronisierungspasswort nach dem Standard AES-256-GCM verschlüsselt und ausschließlich in den privaten App-Bereich (appDataFolder) im eigenen Google-Drive-Konto des Nutzers hochgeladen.</li>
-        <li>Andere Geräte, die mit demselben Google-Konto und demselben Synchronisierungspasswort verwendet werden, laden diese verschlüsselten Daten herunter und entschlüsseln sie nur lokal; die entschlüsselten Daten werden in die verschlüsselte Datenbank des jeweiligen Geräts geschrieben. So erfolgt die Synchronisierung zwischen den Geräten, ohne dass die Daten zu irgendeinem Zeitpunkt unverschlüsselt übertragen werden.</li>
+        <li>Andere Geräte, die mit demselben Google-Konto und demselben Synchronisierungspasswort verwendet werden, laden diese verschlüsselten Daten herunter und entschlüsseln sie nur lokal; die entschlüsselten Daten werden in die verschlüsselte Datenbank des jeweiligen Geräts geschrieben. So werden Klienten- und Praxisdaten zu keinem Zeitpunkt unverschlüsselt zwischen den Geräten übertragen. Damit die Synchronisierung funktioniert, werden nur Gerätenamen, Plattform, Zeitpunkt der letzten Synchronisierung und der Text der Sicherheitsfrage (nicht die Antwort) unverschlüsselt im eigenen Google-Drive-Bereich des Nutzers gespeichert; die E-Mail-Adresse des verbundenen Google-Kontos wird nur auf dem Gerät gespeichert.</li>
         <li>Der Verschlüsselungsschlüssel wird nirgendwohin gesendet; er wird ausschließlich auf dem Gerät des Nutzers aus dem Synchronisierungspasswort abgeleitet. Niemand, auch nicht Google und nicht der Entwickler, kann die verschlüsselten Daten entschlüsseln.</li>
     </ul>
 
     <h2>KI-Nutzung und Datenweitergabe</h2>
     <ul>
         <li>Die KI-Funktionen sind vollständig optional. Der Nutzer gibt seinen eigenen API-Schlüssel ein und entscheidet selbst, welche Daten verarbeitet werden.</li>
-        <li>Bei Nutzung der KI werden nur die betreffenden Sitzungsnotizen, Testdaten oder Bilder an die Google-Gemini-API gesendet.</li>
+        <li>Bei Nutzung der KI werden nur die verarbeiteten Inhalte (die betreffenden Sitzungsnotizen, die privaten Klientennotizen, Testdaten oder Bilder) sowie, falls eingetragen, Alter und Geschlecht des Klienten an die Google-Gemini-API gesendet; bei der Gesamtbewertung werden außerdem die Daten der Sitzungen und Tests übermittelt. Namen, Telefonnummern und E-Mail-Adressen werden nicht gesendet.</li>
         <li>Identitätsangaben der Klientinnen und Klienten (Name, Telefon, E-Mail, Adresse) werden von der App nicht an den KI-Dienst gesendet; diese Datenfelder fließen in keine Analyse ein. Freitextfelder wie Sitzungsnotizen, Testantworten und die Notizen in der Klientenkarte werden jedoch unverändert in die Analyse einbezogen – es liegt in der Verantwortung des Nutzers, in diese Felder keine Angaben einzutragen, die die Identität des Klienten preisgeben könnten.</li>
         <li>Die Datennutzungsrichtlinien von Google hängen vom API-Tarif des Nutzers (kostenlos/kostenpflichtig) ab. Ausführliche Informationen finden Sie im API-Leitfaden in der App.</li>
     </ul>
@@ -134,14 +134,14 @@
         <li><strong>Google-Gemini-API:</strong> Optionale KI-Analyse (mit dem eigenen API-Schlüssel des Nutzers).</li>
         <li><strong>Google Drive:</strong> Optionale verschlüsselte Synchronisierung (eigenes Konto des Nutzers).</li>
         <li><strong>Google Play / App Store:</strong> App-Vertrieb und Lizenzprüfung.</li>
-        <li><strong>RevenueCat:</strong> Für den Kaufablauf des Abonnements, die Belegprüfung und die Prüfung des Abonnement-/Lizenzstatus beim App-Start werden eine gerätespezifische zufällige Nutzerkennung (App User ID) und der Kaufbeleg des Stores weitergegeben. Geschenklizenzen werden ebenfalls über diese Kennung zugewiesen. Personenbezogene Daten (Name, E-Mail, Sitzungsnotizen, vertrauliche Klienteninformationen) werden nicht weitergegeben.</li>
-        <li>Die App führt außerdem eine regelmäßige Erreichbarkeitsprüfung ohne Nutzerdaten durch, um festzustellen, ob eine Internetverbindung besteht. Abgesehen davon und von Support-E-Mails, die der Nutzer freiwillig über Info > Support/Feedback auslöst, findet keine Datenübermittlung an Dienste Dritter statt.</li>
+        <li><strong>RevenueCat:</strong> Für den Kaufablauf des Abonnements, die Belegprüfung und die Prüfung des Abonnement-/Lizenzstatus beim App-Start werden eine gerätespezifische zufällige Nutzerkennung (App User ID) und der Kaufbeleg des Stores weitergegeben. Geschenklizenzen werden ebenfalls über diese Kennung zugewiesen. Mit diesen Anfragen übermittelt die iOS-Bibliothek von RevenueCat außerdem Gerätemodell, Betriebssystemversion, Sprache, Store-Land und Apples app-spezifische Gerätekennung (IDFV); aus diesen Daten erstellt RevenueCat Abonnementstatistiken für den Entwickler. Personenbezogene Daten (Name, E-Mail, Sitzungsnotizen, vertrauliche Klienteninformationen) werden nicht weitergegeben.</li>
+        <li>Die App sendet außerdem regelmäßig eine Anfrage ohne Nutzerdaten an Googles Adresse zur Verbindungsprüfung, um festzustellen, ob eine Internetverbindung besteht. Abgesehen davon und von Support-E-Mails, die der Nutzer freiwillig über Info > Support/Feedback auslöst, findet keine Datenübermittlung an Dienste Dritter statt.</li>
     </ul>
 
     <h2>Keine Werbung, kein Tracking</h2>
     <ul>
         <li>PsyAgenda zeigt keine Werbung an. Es gibt keine Integration von Werbenetzwerken.</li>
-        <li>Es ist kein Analysedienst enthalten (Google Analytics, Firebase Analytics, Mixpanel usw.); es werden keine Nutzungsstatistiken erhoben.</li>
+        <li>Es ist kein Analysedienst enthalten (Google Analytics, Firebase Analytics, Mixpanel usw.); es werden keine Nutzungsstatistiken innerhalb der App erhoben. Abonnementstatistiken erhält der Entwickler ausschließlich über RevenueCat, auf Grundlage der Abonnementdaten.</li>
         <li>Im Sinne der Apple App Tracking Transparency (ATT) findet kein Tracking statt; Werbekennungen wie die IDFA werden nicht angefordert.</li>
         <li>Es wird kein Dienst für Crash-Reporting oder automatische Fehlerberichte verwendet. Technische Fehleraufzeichnungen werden nur mit vom Nutzer manuell ausgelösten Support-E-Mails übermittelt.</li>
     </ul>

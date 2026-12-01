@@ -64,7 +64,7 @@
 <main>
     <div class="wrap page-head">
         <h1>Política de Privacidade</h1>
-        <p class="subtitle">Última atualização: 16 de agosto de 2026 (versão do acordo: 7)</p>
+        <p class="subtitle">Última atualização: 1º de dezembro de 2026 (versão do acordo: 8)</p>
     </div>
     <div class="wrap doc-layout">
         <aside class="toc">
@@ -108,14 +108,14 @@
     <ul>
         <li>A sincronização é totalmente opcional e vem desativada por padrão.</li>
         <li>Quando a sincronização está ativada, os dados são criptografados no padrão AES-256-GCM com a senha de sincronização definida pelo usuário antes de saírem do dispositivo e são enviados apenas para a área privada do aplicativo (appDataFolder) na conta do Google Drive do próprio usuário.</li>
-        <li>Os outros dispositivos usados com a mesma conta do Google e a mesma senha de sincronização baixam esses dados criptografados e os descriptografam apenas no próprio dispositivo; os dados descriptografados são gravados no banco de dados criptografado desse dispositivo. Assim, a sincronização entre dispositivos acontece sem que os dados circulem sem criptografia em nenhuma etapa.</li>
+        <li>Os outros dispositivos usados com a mesma conta do Google e a mesma senha de sincronização baixam esses dados criptografados e os descriptografam apenas no próprio dispositivo; os dados descriptografados são gravados no banco de dados criptografado desse dispositivo. Assim, os dados dos clientes e do consultório nunca circulam sem criptografia entre os dispositivos. Para que a sincronização funcione, apenas os nomes dos dispositivos, a plataforma, o horário da última sincronização e o texto da pergunta de segurança (não a resposta) ficam sem criptografia no espaço do Google Drive do próprio usuário; o endereço de e-mail da conta do Google conectada é armazenado apenas no dispositivo.</li>
         <li>A chave de criptografia não é enviada a lugar nenhum; ela é derivada da senha de sincronização somente no dispositivo do usuário. Nenhuma parte, nem o Google nem o desenvolvedor, consegue descriptografar os dados criptografados.</li>
     </ul>
 
     <h2>Uso de inteligência artificial e compartilhamento de dados</h2>
     <ul>
         <li>Os recursos de IA são totalmente opcionais. O usuário digita a própria chave de API e decide quais dados serão tratados.</li>
-        <li>Quando a IA é usada, apenas as notas de sessão, os dados de testes ou as imagens correspondentes são enviados à API do Google Gemini.</li>
+        <li>Quando a IA é usada, apenas o conteúdo processado (as notas de sessão correspondentes, as notas privadas do cliente, os dados de testes ou as imagens) e, se tiverem sido informados, a idade e o sexo do cliente são enviados à API do Google Gemini; na avaliação geral, as datas das sessões e dos testes também são enviadas. Nomes, telefones e endereços de e-mail não são enviados.</li>
         <li>Os dados de identificação do cliente (nome e sobrenome, telefone, e-mail, endereço) não são enviados pelo aplicativo ao serviço de IA; esses campos de registro não entram em nenhuma análise. No entanto, os campos de texto livre, como as notas de sessão, as respostas dos testes e as notas da ficha do cliente, entram na análise como estão — é responsabilidade do usuário não inserir nesses campos informações que possam revelar a identidade do cliente.</li>
         <li>As políticas de uso de dados do Google variam conforme o plano de API do usuário (gratuito ou pago). Informações detalhadas estão disponíveis no Guia de API dentro do aplicativo.</li>
     </ul>
@@ -134,14 +134,14 @@
         <li><strong>API do Google Gemini:</strong> análise opcional com IA (com a chave de API do próprio usuário).</li>
         <li><strong>Google Drive:</strong> sincronização criptografada opcional (conta do próprio usuário).</li>
         <li><strong>Google Play / App Store:</strong> distribuição do aplicativo e verificação da licença.</li>
-        <li><strong>RevenueCat:</strong> para o fluxo de compra da assinatura, a validação do recibo e a verificação do status da assinatura/licença na abertura do aplicativo, são compartilhados um identificador de usuário aleatório específico do dispositivo (App User ID) e o recibo de compra da loja. As licenças de presente também são atribuídas por meio desse identificador. Nenhum dado pessoal (nome, e-mail, notas de sessão, informações confidenciais dos clientes) é compartilhado.</li>
-        <li>Além disso, o aplicativo faz uma verificação periódica de conectividade, que não carrega dados do usuário, para detectar se há conexão com a internet. Fora isso, e com exceção dos e-mails de suporte que o usuário inicia voluntariamente pelo fluxo Sobre > Suporte / Feedback, nenhum dado é transferido para serviços de terceiros.</li>
+        <li><strong>RevenueCat:</strong> para o fluxo de compra da assinatura, a validação do recibo e a verificação do status da assinatura/licença na abertura do aplicativo, são compartilhados um identificador de usuário aleatório específico do dispositivo (App User ID) e o recibo de compra da loja. As licenças de presente também são atribuídas por meio desse identificador. Junto com essas solicitações, a biblioteca da RevenueCat para iOS também envia o modelo do dispositivo, a versão do sistema operacional, o idioma, o país da loja e o identificador de dispositivo específico do aplicativo fornecido pela Apple (IDFV); a partir desses registros, a RevenueCat gera estatísticas de assinatura para o desenvolvedor. Nenhum dado pessoal (nome, e-mail, notas de sessão, informações confidenciais dos clientes) é compartilhado.</li>
+        <li>Além disso, o aplicativo envia periodicamente uma solicitação, que não carrega dados do usuário, ao endereço de verificação de conectividade do Google para detectar se há conexão com a internet. Fora isso, e com exceção dos e-mails de suporte que o usuário inicia voluntariamente pelo fluxo Sobre > Suporte / Feedback, nenhum dado é transferido para serviços de terceiros.</li>
     </ul>
 
     <h2>Ausência de publicidade e rastreamento</h2>
     <ul>
         <li>O PsyAgenda não exibe nenhuma publicidade. Não há integração com nenhuma rede de anúncios.</li>
-        <li>Não contém nenhum serviço de análise (Google Analytics, Firebase Analytics, Mixpanel etc.); nenhuma estatística de uso é coletada.</li>
+        <li>Não contém nenhum serviço de análise (Google Analytics, Firebase Analytics, Mixpanel etc.); nenhuma estatística de uso é coletada dentro do aplicativo. As estatísticas de assinatura chegam ao desenvolvedor apenas pela RevenueCat, a partir dos registros de assinatura.</li>
         <li>No âmbito do App Tracking Transparency (ATT) da Apple, nenhum rastreamento é realizado; identificadores de publicidade como o IDFA não são solicitados.</li>
         <li>Nenhum serviço de relatório de falhas nem de relatório automático de erros é utilizado. Os registros técnicos de erro são transmitidos apenas por e-mails de suporte iniciados manualmente pelo usuário.</li>
     </ul>
